@@ -1,0 +1,60 @@
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;background:#1b1b1b;color:#f3f3f3}
+.topbar{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;padding:10px 12px;background:#2a2a2a;border-bottom:1px solid #3a3a3a;z-index:20}
+.topbar .live{width:8px;height:8px;border-radius:9999px;background:#9ef01a;display:inline-block;margin-right:6px}
+.topbar .live-text{font-weight:800;color:#cfcfcf;opacity:.6;letter-spacing:.1em}
+.icon-btn{background:transparent;border:0;color:#ddd;font-size:18px}
+.brand img{filter:drop-shadow(0 2px 4px rgba(0,0,0,.3))}
+
+.screen{display:none;padding:14px;max-width:920px;margin:0 auto}
+.screen.active{display:block}
+.section{margin:18px 0}
+.section-title{font-weight:900;font-size:20px;letter-spacing:.3px}
+.section-title.with-icon .icon{margin-right:8px}
+.muted{color:#b6b6b6}
+
+.carousel{display:grid;grid-auto-flow:column;grid-auto-columns:80%;gap:12px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+.slide{position:relative;border-radius:16px;overflow:hidden;scroll-snap-align:start;background:#333}
+.slide img{width:100%;height:160px;object-fit:cover;display:block}
+.slide .badge{position:absolute;bottom:10px;right:10px;background:#ff44cc;color:#fff;padding:6px 10px;font-weight:700;border-radius:999px;font-size:12px;box-shadow:0 6px 16px rgba(0,0,0,.4)}
+
+.grid-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card{background:linear-gradient(180deg,#2c2c2c,#232323);border:1px solid #3a3a3a;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.card img{width:100%;height:160px;object-fit:cover;display:block}
+.card .body{padding:12px}
+.card .title{font-weight:800}
+.timechip{position:absolute;right:10px;bottom:10px;background:#fff;color:#222;border-radius:12px;padding:2px 8px;font-size:12px;font-weight:800}
+
+.tabs{display:flex;gap:8px;padding:8px}
+.tab{flex:0 0 auto;padding:10px 14px;border-radius:12px;border:1px solid #3a3a3a;background:#2c2c2c;color:#ddd;font-weight:700}
+.tab.active{background:#ff2ea6;border-color:#ff2ea6}
+
+.pill-row{display:flex;gap:10px;padding:0 8px 8px 8px;overflow:auto}
+.pill{padding:8px 12px;border-radius:999px;border:1px solid #3a3a3a;background:#262626;color:#eee;font-weight:700;white-space:nowrap}
+.pill.active{background:#7c3aed;border-color:#7c3aed}
+
+.stack-list{display:grid;gap:12px;padding:8px}
+
+.match-card{position:relative;display:flex;align-items:center;gap:10px;padding:14px;border-radius:16px;background:radial-gradient(120% 120% at 0% 0%,#2a2a2a,#1f1f1f);border:1px solid #3a3a3a}
+.match-card .league{position:absolute;top:10px;left:10px;background:#ff2ea6;color:white;padding:4px 8px;border-radius:999px;font-weight:800;font-size:12px}
+.match-teams{display:flex;align-items:center;gap:8px;font-weight:800}
+.badge{padding:4px 8px;border-radius:999px;border:1px solid #444;background:#2a2a2a;color:#ddd;font-size:12px}
+.match-right{margin-left:auto;text-align:right;font-size:14px;color:#d1d1d1}
+.empty{padding:24px;text-align:center}
+
+.calendar-header{display:flex;align-items:center;justify-content:space-between;padding:10px 4px}
+.calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;padding:8px}
+.day{height:90px;border-radius:16px;border:1px solid #3a3a3a;background:#222;position:relative;overflow:hidden}
+.day.today{background:#fff;color:#111;font-weight:900}
+.day .slot{position:absolute;top:8px;right:8px;background:#7c3aed;color:#fff;padding:4px 8px;border-radius:10px;font-size:12px;font-weight:800}
+
+.btn{border:0;background:#f4a300;color:#111;font-weight:900;border-radius:12px;padding:10px 14px}
+
+.tabbar{position:fixed;left:0;right:0;bottom:0;background:#2a2a2a;border-top:1px solid #3a3a3a;padding:10px 12px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.tab-btn{background:#2f2f2f;border:1px solid #3a3a3a;border-radius:16px;color:#ddd;padding:8px 6px;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:4px}
+.tab-btn.active{background:#3a3a3a}
+.tab-btn span{font-size:12px}
+
+@media (min-width:768px){
+  .grid-cards{grid-template-columns:repeat(3,1fr)}
+  .carousel{grid-auto-columns:40%}
+}

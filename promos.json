@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Nouveaux tapis",
+    "img": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=1200&auto=format&fit=crop",
+    "badge": "Nouveau"
+  },
+  {
+    "title": "Nouveau roster",
+    "img": "https://images.unsplash.com/photo-1520975693416-35a3e0fef4d0?q=80&w=1200&auto=format&fit=crop",
+    "badge": "Actu"
+  },
+  {
+    "title": "Drop boutique",
+    "img": "https://images.unsplash.com/photo-1534098054-4c61f1e3f2d1?q=80&w=1200&auto=format&fit=crop",
+    "badge": "Shop"
+  }
+]

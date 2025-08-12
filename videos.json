@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Entra\u00eenement intensif RL",
+    "cover": "https://images.unsplash.com/photo-1579165466735-3f0eb4c36e52?q=80&w=1200&auto=format&fit=crop",
+    "url": "https://youtube.com",
+    "length": "12:34",
+    "date": "2025-07-29T10:00:00Z"
+  },
+  {
+    "title": "Highlights tournoi",
+    "cover": "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200&auto=format&fit=crop",
+    "url": "https://youtube.com",
+    "length": "08:20",
+    "date": "2025-07-15T10:00:00Z"
+  },
+  {
+    "title": "Strats kick-off",
+    "cover": "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200&auto=format&fit=crop",
+    "url": "https://youtube.com",
+    "length": "09:10",
+    "date": "2025-07-10T10:00:00Z"
+  }
+]

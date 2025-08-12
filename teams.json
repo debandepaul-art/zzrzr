@@ -1,0 +1,17 @@
+[
+  {
+    "id": "GM",
+    "name": "Gentle Pals",
+    "logo": "assets/img/team-gm.png"
+  },
+  {
+    "id": "VIT",
+    "name": "Vital Bees",
+    "logo": "assets/img/team-vit.png"
+  },
+  {
+    "id": "KC",
+    "name": "Karmine Blue",
+    "logo": "assets/img/team-kc.png"
+  }
+]

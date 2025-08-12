@@ -1,0 +1,38 @@
+[
+  {
+    "id": "m1",
+    "teamA": "GM",
+    "teamB": "KC",
+    "dateUTC": "2025-08-20T18:00:00Z",
+    "bo": 5,
+    "league": "RLCS Qualifier",
+    "status": "upcoming",
+    "scoreA": 0,
+    "scoreB": 0,
+    "game": "RL"
+  },
+  {
+    "id": "m2",
+    "teamA": "GM",
+    "teamB": "VIT",
+    "dateUTC": "2025-08-22T19:00:00Z",
+    "bo": 5,
+    "league": "Showmatch",
+    "status": "upcoming",
+    "scoreA": 0,
+    "scoreB": 0,
+    "game": "RL"
+  },
+  {
+    "id": "m3",
+    "teamA": "KC",
+    "teamB": "VIT",
+    "dateUTC": "2025-07-20T17:00:00Z",
+    "bo": 5,
+    "league": "RLCS",
+    "status": "past",
+    "scoreA": 3,
+    "scoreB": 2,
+    "game": "RL"
+  }
+]

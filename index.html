@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>Rocket League Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Top status bar (inspired) -->
+  <header class="topbar">
+    <div class="left">
+      <span class="dot live"></span><span class="live-text">LIVE</span>
+    </div>
+    <div class="brand">
+      <img src="assets/img/rlh-badge.svg" alt="RLH" width="32" height="32">
+    </div>
+    <div class="right">
+      <button id="settingsBtn" aria-label="Réglages" class="icon-btn">⚙️</button>
+    </div>
+  </header>
+
+  <!-- Content container -->
+  <main id="content">
+    <!-- Home -->
+    <section id="home" class="screen active">
+      <div class="carousel" id="promo-carousel">
+        <!-- slides injected by JS -->
+      </div>
+
+      <div class="section">
+        <h2 class="section-title with-icon">
+          <span class="icon">📅</span> <span>Matchs à l'affiche</span>
+        </h2>
+        <p class="muted">Plus de matchs à venir pour vos jeux favoris !</p>
+        <div id="featured-matches" class="grid-cards"></div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title with-icon">
+          <span class="icon">▶️</span> <span>Rocket League Hub</span>
+        </h2>
+        <div id="latest-videos" class="grid-cards"></div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title with-icon">
+          <span class="icon">👕</span> <span>À la une dans notre shop</span>
+        </h2>
+        <div id="shop-highlights" class="grid-cards"></div>
+      </div>
+    </section>
+
+    <!-- Matches -->
+    <section id="matches" class="screen">
+      <div class="tabs">
+        <button class="tab active" data-filter="upcoming">À venir</button>
+        <button class="tab" data-filter="past">Passés</button>
+        <button class="tab" data-filter="all">Tous</button>
+      </div>
+
+      <div class="pill-row" id="games-pills">
+        <!-- pills injected -->
+      </div>
+
+      <div id="matches-list" class="stack-list"></div>
+      <div class="empty muted">D'autres matchs arriveront bientôt !</div>
+    </section>
+
+    <!-- Calendar -->
+    <section id="calendar" class="screen">
+      <div class="calendar-header">
+        <h2>Août 2025</h2>
+        <button id="todayBtn" class="btn">Aujourd'hui</button>
+      </div>
+      <div class="calendar-grid" id="calendar-grid">
+        <!-- days injected -->
+      </div>
+    </section>
+
+    <!-- Shop -->
+    <section id="shop" class="screen">
+      <div class="section">
+        <h2 class="section-title with-icon"><span class="icon">🛒</span><span>Boutique</span></h2>
+        <p class="muted">Lien externe pour la boutique. Remplacez l'URL dans <code>app.js</code>.</p>
+        <a class="btn" href="https://example.com" target="_blank" rel="noreferrer">Ouvrir la boutique</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bottom nav -->
+  <nav class="tabbar">
+    <button data-target="home" class="tab-btn active">🏠<span>Home</span></button>
+    <button data-target="matches" class="tab-btn">⚔️<span>Matchs</span></button>
+    <button data-target="calendar" class="tab-btn">📆<span>Calendrier</span></button>
+    <button data-target="shop" class="tab-btn">👕<span>Shop</span></button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
